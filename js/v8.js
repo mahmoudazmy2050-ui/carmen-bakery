@@ -6,7 +6,7 @@ var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 var wrap=$('.fb-wrap');
 if(wrap){
  var c=document.createElement('i');c.className='fb-curl';c.setAttribute('aria-hidden','true');wrap.appendChild(c);
- var b=document.createElement('button');b.type='button';b.className='fb-cue';b.innerHTML='اقلبي ←';b.setAttribute('aria-label','اقلبي الصفحة');wrap.appendChild(b);
+ var b=document.createElement('button');b.type='button';b.className='fb-cue';b.innerHTML='←';b.setAttribute('aria-label','اقلبي الصفحة');wrap.appendChild(b);
  var t=function(){wrap.classList.add('touched')};
  b.addEventListener('click',function(){var n=$('.fb-next');if(n)n.click();t()});
  ['pointerdown','keydown','touchstart'].forEach(function(e){$('.fb-stage').addEventListener(e,t,{passive:true})});

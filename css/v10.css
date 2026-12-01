@@ -44,7 +44,7 @@ html body footer a.ft-cta,html body footer a.ft-cta span{font-size:clamp(1.6rem,
 .ft-pile .pc{position:absolute;bottom:0;left:var(--l);width:var(--s);height:var(--s);transform:rotate(var(--r));transition:transform .35s cubic-bezier(.3,1.6,.5,1);filter:drop-shadow(0 6px 6px #0006);pointer-events:auto;cursor:pointer}
 .ft-pile .pc:hover{transform:translateY(-16px) rotate(calc(var(--r) + 40deg))}
 .ft-pile svg{width:100%;height:100%}
-#menu .fb-front{position:relative}
+#menu .fb-front{position:absolute}
 #menu .fb-front::after{content:'';position:absolute;inset-inline-start:-30px;bottom:-30px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#e8b27a,#d99a5b 60%,#c08043);opacity:.18;pointer-events:none}
 #menu .fb-front::before{content:'';position:absolute;top:0;inset-inline-end:26px;width:26px;height:64px;background:var(--acc);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);z-index:2}
 @media(max-width:700px){.ft-pile{height:90px}.ft-pile .pc{--s:48px!important}}
